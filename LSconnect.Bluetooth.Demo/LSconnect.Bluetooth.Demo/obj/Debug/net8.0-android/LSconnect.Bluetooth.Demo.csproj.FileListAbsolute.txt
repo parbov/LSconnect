@@ -1062,5 +1062,4 @@ C:\Users\Petko\source\repos\LSconnect.Bluetooth.Demo\LSconnect.Bluetooth.Demo\ob
 C:\Users\Petko\source\repos\LSconnect.Bluetooth.Demo\LSconnect.Bluetooth.Demo\obj\Debug\net8.0-android\stamp\_GenerateJavaStubs.stamp
 C:\Users\Petko\source\repos\LSconnect.Bluetooth.Demo\LSconnect.Bluetooth.Demo\obj\Debug\net8.0-android\stamp\_GeneratePackageManagerJava.stamp
 C:\Users\Petko\source\repos\LSconnect.Bluetooth.Demo\LSconnect.Bluetooth.Demo\obj\Debug\net8.0-android\stamp\_ResolveLibraryProjectImports.stamp
-C:\Users\Petko\source\repos\LSconnect.Bluetooth.Demo\LSconnect.Bluetooth.Demo\obj\Debug\net8.0-android\android\assets\LSconnect.Bluetooth.dll
 C:\Users\Petko\source\repos\LSconnect.Bluetooth.Demo\LSconnect.Bluetooth.Demo\obj\Debug\net8.0-android\android\assets\System.Private.CoreLib.dll

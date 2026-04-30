@@ -6,7 +6,6 @@ public class MonoPackageManager_Resources {
 		"GoogleGson.dll",
 		"InTheHand.AndroidActivity.dll",
 		"InTheHand.Net.Bluetooth.dll",
-		"LSconnect.Bluetooth.dll",
 		"LSconnect.Bluetooth.Android.dll",
 		"Microsoft.Extensions.Configuration.dll",
 		"Microsoft.Extensions.Configuration.Abstractions.dll",

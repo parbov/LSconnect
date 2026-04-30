@@ -43,6 +43,10 @@
                 x:Name="ReadButton"
                 Clicked="OnReadQualityClicked" />
 
+        <Button Text="Read for 10 seconds"
+                x:Name="ReadTimeoutButton"
+                Clicked="OnReadTimeoutClicked" />
+
         <Button Text="Disconnect"
                 x:Name="DisconnectButton"
                 Clicked="OnDisconnectClicked" />

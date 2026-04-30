@@ -42,6 +42,7 @@ namespace LSconnect.Bluetooth.Demo
         {
             ConnectButton.IsEnabled = !connected;
             ReadButton.IsEnabled = connected;
+            ReadTimeoutButton.IsEnabled = connected;
             DisconnectButton.IsEnabled = connected;
         }
 
@@ -83,6 +84,21 @@ namespace LSconnect.Bluetooth.Demo
 
                 AppendLog($"Connecting to {device.Name} ({device.Address})...");
                 await _terminal!.ConnectAsync(device);
+
+                AppendLog("Validating device...");
+
+                var ok = await _terminal.ValidateAnalyzerAsync(
+                    TimeSpan.FromSeconds(3));
+
+                if (!ok)
+                {
+                    await _terminal.DisconnectAsync();
+
+                    await DisplayAlert("Error", "Wrong device selected.", "OK");
+                    return;
+                }
+
+                AppendLog("Device validated.");
 
                 AppendLog("Connected.");
                 UpdateButtons(true);
@@ -133,6 +149,76 @@ namespace LSconnect.Bluetooth.Demo
             catch (Exception ex)
             {
                 AppendLog("Read error: " + ex.Message);
+            }
+        }
+
+        private async void OnReadTimeoutClicked(object sender, EventArgs e)
+        {
+            if (_terminal == null)
+            {
+                AppendLog("Not connected.");
+                return;
+            }
+
+            ReadButton.IsEnabled = false;
+            ReadTimeoutButton.IsEnabled = false;
+            DisconnectButton.IsEnabled = false;
+
+            try
+            {
+                AppendLog("Receiving quality parameters for 10 seconds...");
+
+                var receiveTask = _terminal.ReadQualityParametersAsync();
+                var timeoutTask = Task.Delay(TimeSpan.FromSeconds(10));
+
+                var completed = await Task.WhenAny(receiveTask, timeoutTask);
+
+                if (completed == timeoutTask)
+                {
+                    AppendLog("Timed receive finished. Results count: 0");
+                    AppendLog("No data received within timeout.");
+
+                    await _terminal.DisconnectAsync();
+                    _terminal = null;
+
+                    AppendLog("Connection closed after timeout.");
+                    UpdateButtons(false);
+                    return;
+                }
+
+                var result = await receiveTask;
+
+                if (result == null)
+                {
+                    AppendLog("Timed receive finished. Results count: 0");
+                    return;
+                }
+
+                AppendLog("Timed receive finished. Results count: 1");
+                AppendLog("QualityResult:");
+                AppendLog($"  Date/Time: {result.Date} {result.Time}");
+                AppendLog($"  Supplier: {result.Supplier} / {result.DeliveryName}");
+                AppendLog($"  Litres: {result.Litres}");
+                AppendLog($"  Fat: {result.Fat}");
+                AppendLog($"  SNF: {result.SNF}");
+                AppendLog($"  Density: {result.Density}");
+                AppendLog($"  Protein: {result.Protein}");
+                AppendLog($"  Lactose: {result.Lactose}");
+                AppendLog($"  Water: {result.Water}");
+                AppendLog($"  Solids: {result.Solids}");
+                AppendLog($"  Conductivity: {result.Conductivity}");
+                AppendLog($"  pH: {result.Ph}");
+                AppendLog($"  Freezing point: {result.FreezingPoint}");
+                AppendLog($"  Total solids: {result.TotalSolids}");
+            }
+            catch (Exception ex)
+            {
+                AppendLog("Timed receive error: " + ex.Message);
+            }
+            finally
+            {
+                if (_terminal != null)
+                    UpdateButtons(true);
             }
         }
 
