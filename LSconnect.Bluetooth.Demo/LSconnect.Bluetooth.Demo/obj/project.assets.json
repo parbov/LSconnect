@@ -44,7 +44,7 @@
           }
         }
       },
-      "LSconnect.Bluetooth.Android/4.0.0": {
+      "LSconnect.Bluetooth/5.0.0": {
         "type": "package",
         "dependencies": {
           "InTheHand.Net.Bluetooth": "4.1.40",
@@ -2297,7 +2297,7 @@
           }
         }
       },
-      "LSconnect.Bluetooth.Android/4.0.0": {
+      "LSconnect.Bluetooth/5.0.0": {
         "type": "package",
         "dependencies": {
           "InTheHand.Net.Bluetooth": "4.1.40",
@@ -4550,7 +4550,7 @@
           }
         }
       },
-      "LSconnect.Bluetooth.Android/4.0.0": {
+      "LSconnect.Bluetooth/5.0.0": {
         "type": "package",
         "dependencies": {
           "InTheHand.Net.Bluetooth": "4.1.40",
@@ -6803,7 +6803,7 @@
           }
         }
       },
-      "LSconnect.Bluetooth.Android/4.0.0": {
+      "LSconnect.Bluetooth/5.0.0": {
         "type": "package",
         "dependencies": {
           "InTheHand.Net.Bluetooth": "4.1.40",
@@ -9056,7 +9056,7 @@
           }
         }
       },
-      "LSconnect.Bluetooth.Android/4.0.0": {
+      "LSconnect.Bluetooth/5.0.0": {
         "type": "package",
         "dependencies": {
           "InTheHand.Net.Bluetooth": "4.1.40",
@@ -11355,18 +11355,19 @@
         "lib/xamarinios10/InTheHand.Net.Bluetooth.xml"
       ]
     },
-    "LSconnect.Bluetooth.Android/4.0.0": {
-      "sha512": "kNdvvlsEPGhECMKO8i0yGo9sENEM3V1JCORZLYFKyIcXyB6tJfobVLBuQOu87bfryG/7hqYIY2jRHr40E0PqZg==",
+    "LSconnect.Bluetooth/5.0.0": {
+      "sha512": "wW35vwCcVWsygN2T9I9rLHuYMbn/o8GX/hwrfzX//jlIl8JhUjlAhVLgXIGiSC9ac9wkAgWdcYYbEGR4VddkdQ==",
       "type": "package",
-      "path": "lsconnect.bluetooth.android/4.0.0",
+      "path": "lsconnect.bluetooth/5.0.0",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
         "README.md",
         "lib/net8.0-android34.0/LSconnect.Bluetooth.Android.dll",
         "lib/net8.0-android34.0/LSconnect.Bluetooth.Android.xml",
-        "lsconnect.bluetooth.android.4.0.0.nupkg.sha512",
-        "lsconnect.bluetooth.android.nuspec"
+        "lib/net8.0/LSconnect.Bluetooth.Android.dll",
+        "lsconnect.bluetooth.5.0.0.nupkg.sha512",
+        "lsconnect.bluetooth.nuspec"
       ]
     },
     "Microsoft.Extensions.Configuration/8.0.0": {
@@ -14729,7 +14730,7 @@
   },
   "projectFileDependencyGroups": {
     "net8.0-android34.0": [
-      "LSconnect.Bluetooth.Android >= 4.0.0",
+      "LSconnect.Bluetooth >= 5.0.0",
       "Microsoft.Extensions.Logging.Debug >= 8.0.1",
       "Microsoft.Maui.Controls >= 8.0.100",
       "Microsoft.Maui.Controls.Compatibility >= 8.0.100",
@@ -14791,9 +14792,9 @@
       "net8.0-android34.0": {
         "targetAlias": "net8.0-android",
         "dependencies": {
-          "LSconnect.Bluetooth.Android": {
+          "LSconnect.Bluetooth": {
             "target": "Package",
-            "version": "[4.0.0, )"
+            "version": "[5.0.0, )"
           },
           "Microsoft.Extensions.Logging.Debug": {
             "target": "Package",

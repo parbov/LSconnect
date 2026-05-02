@@ -1,5 +1,5 @@
 ﻿
-using LSconnect.Bluetooth.Android;
+using LSconnect.Bluetooth;
 using Microsoft.Extensions.Logging;
 using Microsoft.Maui.Controls;
 using System.Collections.ObjectModel;

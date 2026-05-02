@@ -1,6 +1,6 @@
 ﻿using Microsoft.Extensions.Logging;
 using LSconnect.Bluetooth;
-using LSconnect.Bluetooth.Android;
+
 
 namespace LSconnect.Bluetooth.Demo
 {
@@ -21,7 +21,7 @@ namespace LSconnect.Bluetooth.Demo
     		builder.Logging.AddDebug();
 #endif
 
-            builder.Services.AddLsconnectBluetoothAndroid();
+            builder.Services.AddLsconnectBluetooth();
             builder.Services.AddSingleton<MainPage>();
             builder.Services.AddSingleton<App>();
 

@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\Petko\\source\\repos\\LSconnect.Bluetooth.Demo\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{14D20903-1E2B-452B-88B1-37CA1567F990}|LSconnect.Bluetooth.Demo\\LSconnect.Bluetooth.Demo.csproj|c:\\users\\petko\\source\\repos\\lsconnect.bluetooth.demo\\lsconnect.bluetooth.demo\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{14D20903-1E2B-452B-88B1-37CA1567F990}|LSconnect.Bluetooth.Demo\\LSconnect.Bluetooth.Demo.csproj|solutionrelative:lsconnect.bluetooth.demo\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{14D20903-1E2B-452B-88B1-37CA1567F990}|LSconnect.Bluetooth.Demo\\LSconnect.Bluetooth.Demo.csproj|c:\\users\\petko\\source\\repos\\lsconnect.bluetooth.demo\\lsconnect.bluetooth.demo\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14D20903-1E2B-452B-88B1-37CA1567F990}|LSconnect.Bluetooth.Demo\\LSconnect.Bluetooth.Demo.csproj|solutionrelative:lsconnect.bluetooth.demo\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{14D20903-1E2B-452B-88B1-37CA1567F990}|LSconnect.Bluetooth.Demo\\LSconnect.Bluetooth.Demo.csproj|c:\\users\\petko\\source\\repos\\lsconnect.bluetooth.demo\\lsconnect.bluetooth.demo\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{14D20903-1E2B-452B-88B1-37CA1567F990}|LSconnect.Bluetooth.Demo\\LSconnect.Bluetooth.Demo.csproj|solutionrelative:lsconnect.bluetooth.demo\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{14D20903-1E2B-452B-88B1-37CA1567F990}|LSconnect.Bluetooth.Demo\\LSconnect.Bluetooth.Demo.csproj|c:\\users\\petko\\source\\repos\\lsconnect.bluetooth.demo\\lsconnect.bluetooth.demo\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14D20903-1E2B-452B-88B1-37CA1567F990}|LSconnect.Bluetooth.Demo\\LSconnect.Bluetooth.Demo.csproj|solutionrelative:lsconnect.bluetooth.demo\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,35 +18,32 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{f96a0d64-71fd-316f-b663-924c78154f2a}"
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\Petko\\source\\repos\\LSconnect.Bluetooth.Demo\\LSconnect.Bluetooth.Demo\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "LSconnect.Bluetooth.Demo\\MauiProgram.cs",
+              "ToolTip": "C:\\Users\\Petko\\source\\repos\\LSconnect.Bluetooth.Demo\\LSconnect.Bluetooth.Demo\\MauiProgram.cs",
+              "RelativeToolTip": "LSconnect.Bluetooth.Demo\\MauiProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T18:29:34.436Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "MainPage.xaml",
-              "DocumentMoniker": "C:\\Users\\Petko\\source\\repos\\LSconnect.Bluetooth.Demo\\LSconnect.Bluetooth.Demo\\MainPage.xaml",
-              "RelativeDocumentMoniker": "LSconnect.Bluetooth.Demo\\MainPage.xaml",
-              "ToolTip": "C:\\Users\\Petko\\source\\repos\\LSconnect.Bluetooth.Demo\\LSconnect.Bluetooth.Demo\\MainPage.xaml",
-              "RelativeToolTip": "LSconnect.Bluetooth.Demo\\MainPage.xaml",
-              "ViewState": "AgIAABUAAAAAAAAAAAAAAC8AAAAQAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-04-30T07:07:56.242Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
               "Title": "MainPage.xaml.cs",
               "DocumentMoniker": "C:\\Users\\Petko\\source\\repos\\LSconnect.Bluetooth.Demo\\LSconnect.Bluetooth.Demo\\MainPage.xaml.cs",
               "RelativeDocumentMoniker": "LSconnect.Bluetooth.Demo\\MainPage.xaml.cs",
               "ToolTip": "C:\\Users\\Petko\\source\\repos\\LSconnect.Bluetooth.Demo\\LSconnect.Bluetooth.Demo\\MainPage.xaml.cs",
               "RelativeToolTip": "LSconnect.Bluetooth.Demo\\MainPage.xaml.cs",
-              "ViewState": "AgIAAJ4AAAAAAAAAAAAmwNMAAABDAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-22T16:01:19.93Z",
+              "WhenOpened": "2026-05-02T18:28:47.584Z",
               "EditorCaption": ""
             }
           ]

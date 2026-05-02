@@ -36,7 +36,7 @@ target triple = "armv7-unknown-linux-android21"
 		ptr @__compressedAssemblyData_2; uint8_t* data (0x0)
 	}, ; 2
 	%struct.CompressedAssemblyDescriptor {
-		i32 25088, ; uint32_t uncompressed_file_size (0x6200)
+		i32 25600, ; uint32_t uncompressed_file_size (0x6400)
 		i8 0, ; bool loaded
 		ptr @__compressedAssemblyData_3; uint8_t* data (0x0)
 	}, ; 3
@@ -680,7 +680,7 @@ target triple = "armv7-unknown-linux-android21"
 @__compressedAssemblyData_0 = internal dso_local global [7680 x i8] zeroinitializer, align 1
 @__compressedAssemblyData_1 = internal dso_local global [110080 x i8] zeroinitializer, align 1
 @__compressedAssemblyData_2 = internal dso_local global [151040 x i8] zeroinitializer, align 1
-@__compressedAssemblyData_3 = internal dso_local global [25088 x i8] zeroinitializer, align 1
+@__compressedAssemblyData_3 = internal dso_local global [25600 x i8] zeroinitializer, align 1
 @__compressedAssemblyData_4 = internal dso_local global [127488 x i8] zeroinitializer, align 1
 @__compressedAssemblyData_5 = internal dso_local global [5120 x i8] zeroinitializer, align 1
 @__compressedAssemblyData_6 = internal dso_local global [12800 x i8] zeroinitializer, align 1
