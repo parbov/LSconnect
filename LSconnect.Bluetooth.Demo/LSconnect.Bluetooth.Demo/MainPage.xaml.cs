@@ -1,5 +1,6 @@
 ﻿
 using LSconnect.Bluetooth;
+using LSconnect.Bluetooth.LSconnect.Bluetooth;
 using Microsoft.Extensions.Logging;
 using Microsoft.Maui.Controls;
 using System.Collections.ObjectModel;
@@ -44,6 +45,7 @@ namespace LSconnect.Bluetooth.Demo
             ReadButton.IsEnabled = connected;
             ReadTimeoutButton.IsEnabled = connected;
             DisconnectButton.IsEnabled = connected;
+            TareButton.IsEnabled = connected;
         }
 
         private async void OnScanClicked(object sender, EventArgs e)
@@ -219,6 +221,28 @@ namespace LSconnect.Bluetooth.Demo
             {
                 if (_terminal != null)
                     UpdateButtons(true);
+            }
+        }
+
+        private async void OnTareClicked(object sender, EventArgs e)
+        {
+            try
+            {
+                if (_terminal == null)
+                {
+                    AppendLog("Not connected.");
+                    return;
+                }
+
+                AppendLog("Sending TARE command...");
+
+                await _terminal.SendTareAsync();
+
+                AppendLog("TARE command sent.");
+            }
+            catch (Exception ex)
+            {
+                AppendLog("TARE command error: " + ex.Message);
             }
         }
 

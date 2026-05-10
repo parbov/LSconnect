@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\Petko\\source\\repos\\LSconnect.Bluetooth.Demo\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{14D20903-1E2B-452B-88B1-37CA1567F990}|LSconnect.Bluetooth.Demo\\LSconnect.Bluetooth.Demo.csproj|c:\\users\\petko\\source\\repos\\lsconnect.bluetooth.demo\\lsconnect.bluetooth.demo\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{14D20903-1E2B-452B-88B1-37CA1567F990}|LSconnect.Bluetooth.Demo\\LSconnect.Bluetooth.Demo.csproj|solutionrelative:lsconnect.bluetooth.demo\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{14D20903-1E2B-452B-88B1-37CA1567F990}|LSconnect.Bluetooth.Demo\\LSconnect.Bluetooth.Demo.csproj|c:\\users\\petko\\source\\repos\\lsconnect.bluetooth.demo\\lsconnect.bluetooth.demo\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{14D20903-1E2B-452B-88B1-37CA1567F990}|LSconnect.Bluetooth.Demo\\LSconnect.Bluetooth.Demo.csproj|solutionrelative:lsconnect.bluetooth.demo\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14D20903-1E2B-452B-88B1-37CA1567F990}|LSconnect.Bluetooth.Demo\\LSconnect.Bluetooth.Demo.csproj|c:\\users\\petko\\source\\repos\\lsconnect.bluetooth.demo\\lsconnect.bluetooth.demo\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{14D20903-1E2B-452B-88B1-37CA1567F990}|LSconnect.Bluetooth.Demo\\LSconnect.Bluetooth.Demo.csproj|solutionrelative:lsconnect.bluetooth.demo\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     }
   ],
   "DocumentGroupContainers": [
@@ -23,27 +23,27 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "MauiProgram.cs",
-              "DocumentMoniker": "C:\\Users\\Petko\\source\\repos\\LSconnect.Bluetooth.Demo\\LSconnect.Bluetooth.Demo\\MauiProgram.cs",
-              "RelativeDocumentMoniker": "LSconnect.Bluetooth.Demo\\MauiProgram.cs",
-              "ToolTip": "C:\\Users\\Petko\\source\\repos\\LSconnect.Bluetooth.Demo\\LSconnect.Bluetooth.Demo\\MauiProgram.cs",
-              "RelativeToolTip": "LSconnect.Bluetooth.Demo\\MauiProgram.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-02T18:29:34.436Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
               "Title": "MainPage.xaml.cs",
               "DocumentMoniker": "C:\\Users\\Petko\\source\\repos\\LSconnect.Bluetooth.Demo\\LSconnect.Bluetooth.Demo\\MainPage.xaml.cs",
               "RelativeDocumentMoniker": "LSconnect.Bluetooth.Demo\\MainPage.xaml.cs",
               "ToolTip": "C:\\Users\\Petko\\source\\repos\\LSconnect.Bluetooth.Demo\\LSconnect.Bluetooth.Demo\\MainPage.xaml.cs",
               "RelativeToolTip": "LSconnect.Bluetooth.Demo\\MainPage.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABkAAAAAAAAAAAAcwC8AAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-02T18:28:47.584Z",
+              "WhenOpened": "2026-05-10T14:31:30Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Petko\\source\\repos\\LSconnect.Bluetooth.Demo\\LSconnect.Bluetooth.Demo\\MainPage.xaml",
+              "RelativeDocumentMoniker": "LSconnect.Bluetooth.Demo\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\Petko\\source\\repos\\LSconnect.Bluetooth.Demo\\LSconnect.Bluetooth.Demo\\MainPage.xaml",
+              "RelativeToolTip": "LSconnect.Bluetooth.Demo\\MainPage.xaml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAADMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-10T14:31:09.104Z",
               "EditorCaption": ""
             }
           ]

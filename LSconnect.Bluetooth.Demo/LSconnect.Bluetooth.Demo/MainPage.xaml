@@ -47,6 +47,10 @@
                 x:Name="ReadTimeoutButton"
                 Clicked="OnReadTimeoutClicked" />
 
+        <Button Text="Send Tare"
+                x:Name="TareButton"
+                Clicked="OnTareClicked" />
+
         <Button Text="Disconnect"
                 x:Name="DisconnectButton"
                 Clicked="OnDisconnectClicked" />

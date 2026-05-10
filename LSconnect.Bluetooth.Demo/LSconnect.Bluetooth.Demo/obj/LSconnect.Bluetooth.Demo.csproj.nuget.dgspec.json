@@ -56,7 +56,7 @@
           "dependencies": {
             "LSconnect.Bluetooth": {
               "target": "Package",
-              "version": "[5.0.0, )"
+              "version": "[5.1.0, )"
             },
             "Microsoft.Extensions.Logging.Debug": {
               "target": "Package",
