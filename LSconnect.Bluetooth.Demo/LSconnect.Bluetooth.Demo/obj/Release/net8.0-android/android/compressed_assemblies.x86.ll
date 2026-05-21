@@ -36,7 +36,7 @@ target triple = "i686-unknown-linux-android21"
 		ptr @__compressedAssemblyData_2; uint8_t* data (0x0)
 	}, ; 2
 	%struct.CompressedAssemblyDescriptor {
-		i32 26112, ; uint32_t uncompressed_file_size (0x6600)
+		i32 29696, ; uint32_t uncompressed_file_size (0x7400)
 		i8 0, ; bool loaded
 		ptr @__compressedAssemblyData_3; uint8_t* data (0x0)
 	}, ; 3
@@ -441,7 +441,7 @@ target triple = "i686-unknown-linux-android21"
 		ptr @__compressedAssemblyData_83; uint8_t* data (0x0)
 	}, ; 83
 	%struct.CompressedAssemblyDescriptor {
-		i32 1620992, ; uint32_t uncompressed_file_size (0x18bc00)
+		i32 1620480, ; uint32_t uncompressed_file_size (0x18ba00)
 		i8 0, ; bool loaded
 		ptr @__compressedAssemblyData_84; uint8_t* data (0x0)
 	}, ; 84
@@ -461,7 +461,7 @@ target triple = "i686-unknown-linux-android21"
 		ptr @__compressedAssemblyData_87; uint8_t* data (0x0)
 	}, ; 87
 	%struct.CompressedAssemblyDescriptor {
-		i32 1608192, ; uint32_t uncompressed_file_size (0x188a00)
+		i32 1607680, ; uint32_t uncompressed_file_size (0x188800)
 		i8 0, ; bool loaded
 		ptr @__compressedAssemblyData_88; uint8_t* data (0x0)
 	}, ; 88
@@ -631,7 +631,7 @@ target triple = "i686-unknown-linux-android21"
 		ptr @__compressedAssemblyData_121; uint8_t* data (0x0)
 	}, ; 121
 	%struct.CompressedAssemblyDescriptor {
-		i32 1608192, ; uint32_t uncompressed_file_size (0x188a00)
+		i32 1607680, ; uint32_t uncompressed_file_size (0x188800)
 		i8 0, ; bool loaded
 		ptr @__compressedAssemblyData_122; uint8_t* data (0x0)
 	}, ; 122
@@ -651,7 +651,7 @@ target triple = "i686-unknown-linux-android21"
 		ptr @__compressedAssemblyData_125; uint8_t* data (0x0)
 	}, ; 125
 	%struct.CompressedAssemblyDescriptor {
-		i32 1667584, ; uint32_t uncompressed_file_size (0x197200)
+		i32 1667072, ; uint32_t uncompressed_file_size (0x197000)
 		i8 0, ; bool loaded
 		ptr @__compressedAssemblyData_126; uint8_t* data (0x0)
 	}, ; 126
@@ -680,7 +680,7 @@ target triple = "i686-unknown-linux-android21"
 @__compressedAssemblyData_0 = internal dso_local global [7680 x i8] zeroinitializer, align 1
 @__compressedAssemblyData_1 = internal dso_local global [110080 x i8] zeroinitializer, align 1
 @__compressedAssemblyData_2 = internal dso_local global [151040 x i8] zeroinitializer, align 1
-@__compressedAssemblyData_3 = internal dso_local global [26112 x i8] zeroinitializer, align 1
+@__compressedAssemblyData_3 = internal dso_local global [29696 x i8] zeroinitializer, align 1
 @__compressedAssemblyData_4 = internal dso_local global [129024 x i8] zeroinitializer, align 1
 @__compressedAssemblyData_5 = internal dso_local global [5120 x i8] zeroinitializer, align 1
 @__compressedAssemblyData_6 = internal dso_local global [12800 x i8] zeroinitializer, align 1
@@ -761,11 +761,11 @@ target triple = "i686-unknown-linux-android21"
 @__compressedAssemblyData_81 = internal dso_local global [15416 x i8] zeroinitializer, align 1
 @__compressedAssemblyData_82 = internal dso_local global [19968 x i8] zeroinitializer, align 1
 @__compressedAssemblyData_83 = internal dso_local global [91136 x i8] zeroinitializer, align 1
-@__compressedAssemblyData_84 = internal dso_local global [1620992 x i8] zeroinitializer, align 1
+@__compressedAssemblyData_84 = internal dso_local global [1620480 x i8] zeroinitializer, align 1
 @__compressedAssemblyData_85 = internal dso_local global [303104 x i8] zeroinitializer, align 1
 @__compressedAssemblyData_86 = internal dso_local global [19968 x i8] zeroinitializer, align 1
 @__compressedAssemblyData_87 = internal dso_local global [91136 x i8] zeroinitializer, align 1
-@__compressedAssemblyData_88 = internal dso_local global [1608192 x i8] zeroinitializer, align 1
+@__compressedAssemblyData_88 = internal dso_local global [1607680 x i8] zeroinitializer, align 1
 @__compressedAssemblyData_89 = internal dso_local global [302592 x i8] zeroinitializer, align 1
 @__compressedAssemblyData_90 = internal dso_local global [15432 x i8] zeroinitializer, align 1
 @__compressedAssemblyData_91 = internal dso_local global [15416 x i8] zeroinitializer, align 1
@@ -799,11 +799,11 @@ target triple = "i686-unknown-linux-android21"
 @__compressedAssemblyData_119 = internal dso_local global [15432 x i8] zeroinitializer, align 1
 @__compressedAssemblyData_120 = internal dso_local global [19968 x i8] zeroinitializer, align 1
 @__compressedAssemblyData_121 = internal dso_local global [91136 x i8] zeroinitializer, align 1
-@__compressedAssemblyData_122 = internal dso_local global [1608192 x i8] zeroinitializer, align 1
+@__compressedAssemblyData_122 = internal dso_local global [1607680 x i8] zeroinitializer, align 1
 @__compressedAssemblyData_123 = internal dso_local global [302592 x i8] zeroinitializer, align 1
 @__compressedAssemblyData_124 = internal dso_local global [19968 x i8] zeroinitializer, align 1
 @__compressedAssemblyData_125 = internal dso_local global [91136 x i8] zeroinitializer, align 1
-@__compressedAssemblyData_126 = internal dso_local global [1667584 x i8] zeroinitializer, align 1
+@__compressedAssemblyData_126 = internal dso_local global [1667072 x i8] zeroinitializer, align 1
 @__compressedAssemblyData_127 = internal dso_local global [303104 x i8] zeroinitializer, align 1
 @__compressedAssemblyData_128 = internal dso_local global [15416 x i8] zeroinitializer, align 1
 @__compressedAssemblyData_129 = internal dso_local global [15432 x i8] zeroinitializer, align 1

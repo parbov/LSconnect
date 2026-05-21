@@ -13,7 +13,8 @@ namespace LSconnect.Bluetooth.Demo
         private readonly IBluetoothTerminalFactory _terminalFactory;
         private IBluetoothTerminal? _terminal;
         private readonly ObservableCollection<BtDevice> _devices = new();
-
+        private IBluetoothBufferedTerminal? _bufferedTerminal;
+        
         public MainPage(IBluetoothTerminalFactory terminalFactory)
         {
             InitializeComponent();
@@ -103,6 +104,20 @@ namespace LSconnect.Bluetooth.Demo
                 AppendLog("Device validated.");
 
                 AppendLog("Connected.");
+
+                _bufferedTerminal = _terminal as IBluetoothBufferedTerminal;
+
+                if (_bufferedTerminal != null)
+                {
+                    await _bufferedTerminal.StartBufferedReceivingAsync();
+                    AppendLog("Buffered receiver started.");
+                }
+                else
+                {
+                    AppendLog("Buffered receiver is not supported by this terminal.");
+                }
+
+                UpdateButtons(true);
                 UpdateButtons(true);
             }
             catch (Exception ex)
@@ -162,66 +177,62 @@ namespace LSconnect.Bluetooth.Demo
                 return;
             }
 
+            if (_bufferedTerminal == null)
+            {
+                AppendLog("Buffered receiving is not available.");
+                return;
+            }
+
             ReadButton.IsEnabled = false;
             ReadTimeoutButton.IsEnabled = false;
             DisconnectButton.IsEnabled = false;
+            TareButton.IsEnabled = false;
 
             try
             {
-                AppendLog("Receiving quality parameters for 10 seconds...");
+                AppendLog("Waiting for buffered quality parameters for 10 seconds...");
 
-                var receiveTask = _terminal.ReadQualityParametersAsync();
-                var timeoutTask = Task.Delay(TimeSpan.FromSeconds(10));
-
-                var completed = await Task.WhenAny(receiveTask, timeoutTask);
-
-                if (completed == timeoutTask)
-                {
-                    AppendLog("Timed receive finished. Results count: 0");
-                    AppendLog("No data received within timeout.");
-
-                    await _terminal.DisconnectAsync();
-                    _terminal = null;
-
-                    AppendLog("Connection closed after timeout.");
-                    UpdateButtons(false);
-                    return;
-                }
-
-                var result = await receiveTask;
+                var result = await _bufferedTerminal.WaitForQualityParametersAsync(
+                    TimeSpan.FromSeconds(10));
 
                 if (result == null)
                 {
-                    AppendLog("Timed receive finished. Results count: 0");
+                    AppendLog("Buffered receive timeout. Results count: 0");
+                    AppendLog("Connection remains active. You can try again.");
                     return;
                 }
 
-                AppendLog("Timed receive finished. Results count: 1");
-                AppendLog("QualityResult:");
-                AppendLog($"  Date/Time: {result.Date} {result.Time}");
-                AppendLog($"  Supplier: {result.Supplier} / {result.DeliveryName}");
-                AppendLog($"  Litres: {result.Litres}");
-                AppendLog($"  Fat: {result.Fat}");
-                AppendLog($"  SNF: {result.SNF}");
-                AppendLog($"  Density: {result.Density}");
-                AppendLog($"  Protein: {result.Protein}");
-                AppendLog($"  Lactose: {result.Lactose}");
-                AppendLog($"  Water: {result.Water}");
-                AppendLog($"  Solids: {result.Solids}");
-                AppendLog($"  Conductivity: {result.Conductivity}");
-                AppendLog($"  pH: {result.Ph}");
-                AppendLog($"  Freezing point: {result.FreezingPoint}");
-                AppendLog($"  Total solids: {result.TotalSolids}");
+                AppendLog("Buffered receive finished. Results count: 1");
+                LogQualityResult(result);
             }
             catch (Exception ex)
             {
-                AppendLog("Timed receive error: " + ex.Message);
+                AppendLog("Buffered receive error: " + ex.Message);
             }
             finally
             {
                 if (_terminal != null)
                     UpdateButtons(true);
             }
+        }
+
+        private void LogQualityResult(QualityResult result)
+        {
+            AppendLog("QualityResult:");
+            AppendLog($"  Date/Time: {result.Date} {result.Time}");
+            AppendLog($"  Supplier: {result.Supplier} / {result.DeliveryName}");
+            AppendLog($"  Litres: {result.Litres}");
+            AppendLog($"  Fat: {result.Fat}");
+            AppendLog($"  SNF: {result.SNF}");
+            AppendLog($"  Density: {result.Density}");
+            AppendLog($"  Protein: {result.Protein}");
+            AppendLog($"  Lactose: {result.Lactose}");
+            AppendLog($"  Water: {result.Water}");
+            AppendLog($"  Solids: {result.Solids}");
+            AppendLog($"  Conductivity: {result.Conductivity}");
+            AppendLog($"  pH: {result.Ph}");
+            AppendLog($"  Freezing point: {result.FreezingPoint}");
+            AppendLog($"  Total solids: {result.TotalSolids}");
         }
 
         private async void OnTareClicked(object sender, EventArgs e)
